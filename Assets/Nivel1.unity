@@ -301,7 +301,7 @@ MonoBehaviour:
   culturalFact: "Tejido artesanalmente con fibras de ca\xF1a flecha por la cultura
     Zen\xFA en C\xF3rdoba y Sucre, este ic\xF3nico sombrero es Patrimonio Cultural
     de la Naci\xF3n y s\xEDmbolo oficial de Colombia."
-  itemImage: {fileID: 21300000, guid: 07004262cdcc9114a826ff838b2bbb19, type: 3}
+  itemImage: {fileID: -4686593115282990325, guid: 07004262cdcc9114a826ff838b2bbb19, type: 3}
 --- !u!1 &56863823
 GameObject:
   m_ObjectHideFlags: 0
@@ -1690,7 +1690,7 @@ MonoBehaviour:
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
